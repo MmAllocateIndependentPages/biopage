@@ -6,7 +6,7 @@ no frameworks, no build step. just html, css and a bit of js.
 
 **live example:** https://mmallocateindependentpages.github.io/biopage/
 
-![preview](preview.png)
+![preview](screenshot.png)
 
 ## how to use
 
